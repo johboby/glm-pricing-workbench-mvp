@@ -1,5 +1,9 @@
 # GLM 费率分析工作台 · MVP
 
+**在线阅读**：[GitHub](https://github.com/johboby/glm-pricing-workbench-mvp) ｜ [Gitee](https://gitee.com/deepcy/glm-pricing-workbench-mvp) ｜ [GitCode](https://gitcode.com/a313136031/glm-pricing-workbench-mvp)
+**详细文档**：[docs/index.md](docs/index.md) ｜ [Wiki](https://github.com/johboby/glm-pricing-workbench-mvp/wiki)
+
+
 本地运行的非寿险费率厘定分析工作台。精算师上传保单级 CSV，显式确认字段口径与基准水平，
 一次跑通 **Poisson 频率 + Gamma 强度 + Tweedie 纯保费** 三族 GLM，拿到系数表、费率表、
 诊断图与可复现的运行快照。
@@ -120,3 +124,17 @@ GLMM/多维信度、多人与权限、云端部署与账号体系、自动上线
 | `figures/` | 产品化研究报告的 3 张配图 |
 
 方法、文献、PRD、竞品功能矩阵与路线图见配套的三份研究报告。
+
+## 相关项目
+
+- [glm-rate-pricing-research](https://github.com/johboby/glm-rate-pricing-research) — 非寿险费率厘定 GLM 研究报告与产品化研究
+- [roi-takt-simulator-mvp](https://github.com/johboby/roi-takt-simulator-mvp) — 按工位拆解节拍与投入产出，测算自动化 ROI
+- [product-mvp](https://github.com/johboby/product-mvp) — 产品 MVP 定义、验收文档与构建工具包
+
+## 联系与交流
+
+- **公众号**：揽月界（企业介绍与产品动态）
+- **邮箱**：samhoclub@163.com
+- **微信**：cy321one
+- **博客**：https://johboby.github.io/lanyuejie-blog/
+- **问题反馈**：提交 [Issues](https://github.com/johboby/glm-pricing-workbench-mvp/issues)，或通过邮箱/微信联系
