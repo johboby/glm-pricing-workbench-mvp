@@ -1,7 +1,7 @@
 # GLM 费率分析工作台 · MVP
 
 **在线阅读**：[GitHub](https://github.com/johboby/glm-pricing-workbench-mvp) ｜ [Gitee](https://gitee.com/deepcy/glm-pricing-workbench-mvp) ｜ [GitCode](https://gitcode.com/a313136031/glm-pricing-workbench-mvp)
-**详细文档**：[docs/index.md](docs/index.md) ｜ [Wiki](https://github.com/johboby/glm-pricing-workbench-mvp/wiki)
+**详细文档**：[docs/index.md](docs/index.md)
 
 
 本地运行的非寿险费率厘定分析工作台。精算师上传保单级 CSV，显式确认字段口径与基准水平，
